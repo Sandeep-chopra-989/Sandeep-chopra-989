@@ -5,11 +5,11 @@
 
 ###
 
-<p align="left">My name is Sandeep Chopra <br>Data Analyst | Ex-Intern @ Oasis Infobyte & Hoping Minds | Deloitte Job Simulation & Google Certified | Python • SQL • Power BI • Excel | Data Storytelling • Problem Solving • Stakeholder Communication | Critical Thinker</p>
+<p align="left">My name is Sandeep  <br>Data Analyst | Ex-Intern @ Hoping Minds | Deloitte Job Simulation & Google Certified | Python • SQL • Power BI • Excel | Data Storytelling • Problem Solving • Stakeholder Communication | Critical Thinker</p>
 
 ###
 
-<h2 align="left">A dedicated final-year B.Tech student in Information Technology at Seth Jai Parkash Mukand Lal Institute of Engineering & Technology, expected to graduate in May 2026. With certifications in Google Professional Data Analytics,Microsoft Data Analysis and GFG Data Science, I bring a strong foundation in data analysis, Python, SQL, Power BI, and data modeling. <br><br>At Oasis Infobyte, I contributed to improving data accuracy and automating workflows by leveraging SQL, Python, and Power BI. By designing interactive dashboards and performing root cause analyses, I supported data-driven decisions that enhanced operational performance. I aim to apply my skills and education to drive impactful data solutions in professional environments.</h2>
+<h2 align="left">A dedicated final-year B.Tech student in Information Technology at Seth Jai Parkash Mukand Lal Institute of Engineering & Technology, expected to graduate in May 2026. With certifications in Google Professional Data Analyticsand GFG Data Science, I bring a strong foundation in data analysis, Python, SQL, Power BI, and data modeling. <br><br>At Hoping Minds,I contributed to improving data accuracy and automating workflows by leveraging SQL, Python, and Power BI. By designing interactive dashboards and performing root cause analyses, I supported data-driven decisions that enhanced operational performance. I aim to apply my skills and education to drive impactful data solutions in professional environments.</h2>
 
 ###
 
