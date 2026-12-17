@@ -5,7 +5,7 @@
 
 ###
 
-<p align="left">My name is Sandeep  <br>Data Analyst | Ex-Intern @ Hoping Minds | Deloitte Job Simulation & Google Certified | Python • SQL • Power BI • Excel | Data Storytelling • Problem Solving • Stakeholder Communication | Critical Thinker</p>
+<p align="left">My name is Sandeep  <br>Data Analyst | MBA @ Chitkara University | Deloitte Job Simulation & Google Certified | Python • SQL • Power BI • Excel | Data Storytelling • Problem Solving • Stakeholder Communication | Critical Thinker</p>
 
 
 ###
